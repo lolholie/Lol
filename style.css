@@ -1,0 +1,202 @@
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Page Background ===== */
+body {
+  background-color: blue;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  padding: 20px;
+}
+
+/* ===== Page Header (above main box) ===== */
+#page-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 10px;
+}
+
+#page-header h1 {
+  font-size: 1.8em;
+  text-decoration: underline;
+  margin-bottom: 6px;
+}
+
+#page-header h2 {
+  font-size: 1.1em;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+#page-header p {
+  font-size: 0.85em;
+}
+
+/* ===== Main Box ===== */
+#main-box {
+  width: 900px;
+  min-height: 600px;
+  margin: 0 auto;
+  border: 10px solid white;
+  display: flex;
+  flex-direction: row;
+}
+
+/* ===== Navigation Column ===== */
+#navi {
+  width: 200px;
+  min-height: 100%;
+  background-color: lime;
+  border-right: 10px solid white;
+  padding: 10px;
+  flex-shrink: 0;
+}
+
+#navi h2 {
+  margin: 0;
+  font-size: 1em;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+#navi ul {
+  list-style: none;
+  margin-bottom: 12px;
+}
+
+#navi ul li a {
+  color: black;
+  text-decoration: none;
+  font-size: 0.9em;
+  display: block;
+  padding: 2px 0;
+}
+
+#navi ul li a:hover {
+  text-decoration: underline;
+}
+
+#navi ul li.linie {
+  border-top: 1px solid black;
+  margin: 3px 0;
+}
+
+#navi img {
+  display: block;
+  border: 1px solid #999;
+  margin-bottom: 5px;
+}
+
+#navi .img-caption {
+  font-size: 0.75em;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+#navi .home-link {
+  color: lime;
+  background-color: green;
+  display: inline-block;
+  padding: 2px 6px;
+  text-decoration: none;
+  font-size: 0.9em;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+#navi .home-link:hover {
+  text-decoration: underline;
+}
+
+#navi .link-caption {
+  font-size: 0.75em;
+}
+
+/* ===== Right Column ===== */
+#right-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* ===== Banner ===== */
+#banner {
+  width: 100%;
+  height: 100px;
+  background-color: lightblue;
+  padding: 15px;
+  border-bottom: 10px solid white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#banner h2 {
+  margin: 0;
+  font-size: 1em;
+  text-align: right;
+  color: darkred;
+}
+
+#banner p {
+  font-size: 0.8em;
+  text-align: right;
+  color: darkred;
+}
+
+/* ===== Content Area ===== */
+#content-area {
+  background-color: lightgreen;
+  flex: 1;
+  padding: 25px;
+  border: none;
+}
+
+#content {
+  margin-bottom: 20px;
+}
+
+#content h2 {
+  margin: 0;
+  font-size: 1.1em;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+#content p {
+  font-size: 0.85em;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ===== Hinweis ===== */
+#hinweis h2 {
+  margin: 0;
+  font-size: 1.1em;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+#hinweis p {
+  font-size: 0.85em;
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+#hinweis img {
+  display: block;
+  margin: 0 auto 6px auto;
+  border: 1px solid #999;
+}
+
+#hinweis .img-caption {
+  font-size: 0.8em;
+  text-align: center;
+}
